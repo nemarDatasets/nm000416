@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "No DBS contact coordinates are released; contacts 0-3 of each lead listed with x, y, z = n/a. The MEG virtual electrodes (MISC channels) have stated MNI coordinates, given in channels.tsv descriptions."
+}

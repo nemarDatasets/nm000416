@@ -1,0 +1,32 @@
+{
+  "source_id": {
+    "Description": "Patient number in the release (subj<N>.zip, subject_details.csv 'Patients')"
+  },
+  "age": {
+    "Description": "Age (subject_details.csv)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex (subject_details.csv)",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "disease_duration": {
+    "Description": "Disease duration (subject_details.csv)",
+    "Units": "year"
+  },
+  "predominant_symptoms": {
+    "Description": "Predominant symptoms (subject_details.csv)"
+  },
+  "updrs3_preop_off": {
+    "Description": "Pre-operative motor UPDRS total OFF medication (subject_details.csv 'Total Pre Off')"
+  },
+  "updrs3_preop_on": {
+    "Description": "Pre-operative motor UPDRS total ON medication (subject_details.csv 'Total Pre On')"
+  },
+  "preop_medication": {
+    "Description": "Pre-operative medication as listed in subject_details.csv"
+  }
+}

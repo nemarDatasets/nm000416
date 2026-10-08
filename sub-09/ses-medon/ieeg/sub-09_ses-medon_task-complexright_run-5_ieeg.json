@@ -1,0 +1,26 @@
+{
+  "TaskName": "complexright",
+  "TaskDescription": "Complex right-hand sequence: successive presses of digits 2, 4 and 3 (record)",
+  "Instructions": "n/a",
+  "SamplingFrequency": 300.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "AuthorsPreprocessing": {
+      "Description": "Signals released at 300 Hz in FieldTrip raw format after the authors' preprocessing (Litvak et al. 2011 Brain; 2012 J Neurosci); MEG channels replaced by beamformer virtual electrodes; STN LFPs bipolar."
+    }
+  },
+  "HardwareFilters": "n/a",
+  "iEEGReference": "bipolar (adjacent contacts of each DBS lead)",
+  "Manufacturer": "n/a (record: simultaneous MEG and STN LFP recordings; acquisition details in Litvak et al. 2011)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 199.0,
+  "DBSChannelCount": 6,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "EMGChannelCount": 2,
+  "EOGChannelCount": 2,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 1,
+  "ElectricalStimulation": false,
+  "MedicationState": "ON (usual dopaminergic medication)"
+}

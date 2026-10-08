@@ -1,0 +1,8 @@
+participant_id	source_id	age	sex	disease_duration	predominant_symptoms	updrs3_preop_off	updrs3_preop_on	preop_medication
+sub-03	3	58	F	10	Dystonia, dyskinesia	55	16	Pramipexole 3mg; Stalevo 400mg; Rasagiline 2mg; Co-beneleldopa 62.5mg as required
+sub-04	4	60	M	15	Dyskinesia, gait freezing	56	10	Co-careldopa 1125mg; Co-beneldopa 250mg; Ropinirole 18mg; Selegiline 10mg; Amantadine 200mg
+sub-08	8	52	M	12	Dystonia	35	10	Rotigotine 4mg; Stalevo 950mg; Rasagiline 1mg
+sub-09	9	58	M	13	Gait Freezing	43	25	Co-careldopa 1000mg; Co-careldopa modified release 125mg; Amantadine 400mg; Co-beneldopa 125mg; Entacapone 600mg; Rasagiline 1mg
+sub-11	11	55	M	15	Tremor, freezing	19	5	Co-beneldopa 1000mg; Ropinirole16mg; Selegiline10mg; Amantadine100mg
+sub-12	12	72	M	9	Off periods + dyskinesia	28	5	Co-careldopa 875mg Pramipexole 0.5mg Amantadine 300mg Entacapone 800mg
+sub-13	13	51	M	8	Off periods + FOG	49	21	Co-beneldopa 550mg Rasagiline 1mg
