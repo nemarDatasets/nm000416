@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Simultaneous subthalamic LFP and MEG-derived cortical activity in Parkinson's disease ON and OFF dopaminergic medication (Litvak et al.; derivative, 300 Hz)",
+  "description": "A derivative BIDS repackaging of simultaneous subthalamic nucleus local field potential (LFP) and magnetoencephalography (MEG)-derived cortical recordings from seven patients with Parkinson's disease with externalised DBS leads. Recordings were made after overnight withdrawal of dopaminergic medication and on usual medication, during rest and simple and complex button-press tasks. Signals are released at 300 Hz and include bipolar STN LFPs, EMG, and MEG beamformer virtual electrodes for SMA and bilateral M1.",
+  "methods_description": "Patients with externalised DBS leads were recorded simultaneously with MEG and STN LFP in OFF and ON medication sessions during rest and simple/complex button-press tasks. MEG was reduced to beamformer virtual electrodes (SMA, left M1, right M1), and STN LFPs were bipolar. The authors' FieldTrip files at 300 Hz were converted to BrainVision float32 with unchanged values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Vladimir Litvak": {
       "orcid": "0000-0001-8535-7452"
@@ -29,6 +34,39 @@
     "Marwan Hariz": {},
     "Peter Brown": {}
   },
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "MEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.31254136",
@@ -95,15 +133,13 @@
     {
       "funder_name": "Marie Curie",
       "award_number": "MEIF-CT-2006 038858",
-      "award_title": "Intra European fellowship"
+      "award_title": "Marie Curie Intra European fellowship"
     },
     {
-      "funder_name": "Parkinson's UK",
-      "award_title": "Training fellowship"
+      "funder_name": "Parkinson's UK"
     },
     {
-      "funder_name": "British Technion Society",
-      "award_title": "Coleman-Cohen fellowship"
+      "funder_name": "British Technion Society"
     },
     {
       "funder_name": "UK Parkinson's Appeal"
@@ -118,14 +154,11 @@
       "funder_name": "NIHR Biomedical Research Centre, Oxford"
     }
   ],
-  "title": "Simultaneous subthalamic LFP and MEG-derived cortical activity in Parkinson's disease ON and OFF dopaminergic medication (Litvak et al.; derivative, 300 Hz)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "881 MB (270 files)"
   ],
@@ -137,42 +170,8 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
+    ".yml",
     ".zip"
   ],
-  "description": "Simultaneous magnetoencephalography (MEG) and subthalamic nucleus (STN) local field potential recordings from seven patients with Parkinson's disease who had externalised DBS leads. This release is a subset of the original cohort, restricted by ethical limits on data sharing. Recordings were made after overnight withdrawal of dopaminergic medication and on usual medication, during rest and simple or complex button-press tasks. This derivative release provides 300 Hz data in BrainVision format, with bipolar STN LFPs, EMG, an event channel, and MEG reduced to beamformer virtual electrodes for SMA and bilateral M1.",
-  "methods_description": "Data were acquired and preprocessed as in Litvak et al. 2011 and 2012. Bipolar STN LFPs, bilateral first-dorsal-interosseous EMG and an event channel were recorded alongside MEG. MEG was reduced to beamformer virtual electrodes at SMA, left M1 and right M1, using MNI coordinates affine-transformed to each patient's anatomy. Signals were released at 300 Hz in FieldTrip format and repackaged as BrainVision float32 with unchanged values.",
-  "keywords": [
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Levodopa",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
-    },
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "MEG"
-    }
-  ],
-  "source_hash": "71cb418bec67feca268cb7d518ee9be34eef219ced6e41b611a679a0328ead8f"
+  "source_hash": "249e72b80a17e80a68e4929bfc457bb0855066456f20c37d5478cb22fd38b39c"
 }
