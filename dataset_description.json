@@ -22,6 +22,9 @@
     "Wellcome Trust"
   ],
   "HowToAcknowledge": "Cite Litvak V et al. (2011) Resting oscillatory cortico-subthalamic connectivity in patients with Parkinson's disease. Brain 134:359-374, doi:10.1093/brain/awq332; Litvak V et al. (2012) J Neurosci, doi:10.1523/JNEUROSCI.0767-12.2012; and the Figshare dataset doi:10.6084/m9.figshare.31254136.",
+  "EthicsApprovals": [
+    "Approved by the joint ethics committee of the National Hospital for Neurology and Neurosurgery and the UCL Institute of Neurology (London, UK); patients gave written informed consent prior to the study onset. Source: Litvak et al. 2012, J Neurosci, doi:10.1523/JNEUROSCI.0767-12.2012 (Materials and Methods), one of the two acquisition references named by the Figshare record; this release is a subset of that cohort."
+  ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1093/brain/awq332.",
     "https://doi.org/10.1523/JNEUROSCI.0767-12.2012",

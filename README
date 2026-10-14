@@ -40,3 +40,14 @@ LFP) is a Duesseldorf cohort; none of its 22 participants matches the age/sex/di
 ## Privacy
 The release holds patient numbers only; the participant table holds age, sex and clinical scores. The MAT-file
 headers carry the authors' 2026 export date, not a recording date. No names or recording dates were found.
+
+## Ethics
+Verbatim from Litvak V et al. (2012) "Movement-related changes in local and long-range synchronization in Parkinson's disease
+revealed by simultaneous magnetoencephalography and intracranial recordings", J Neurosci, doi:10.1523/JNEUROSCI.0767-12.2012
+(Europe PMC PMC3428626, Materials and Methods), one of the acquisition references named by the Figshare record:
+
+> "Seventeen patients (age 55 ± 7 years, 6 female, 2 left-handed) participated in the study. [...] The study was approved by
+> the joint ethics committee of the National Hospital for Neurology and Neurosurgery and the UCL Institute of Neurology and the
+> patients gave written informed consent prior to the study onset."
+
+Scope: the Figshare release holds 7 patients of that cohort ("due to ethical restrictions on data sharing", record).
