@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Simultaneous subthalamic LFP and MEG-derived cortical activity in Parkinson's disease ON and OFF dopaminergic medication (Litvak et al.; derivative, 300 Hz)",
-  "description": "A derivative BIDS repackaging of simultaneous subthalamic nucleus local field potential (LFP) and magnetoencephalography (MEG)-derived cortical recordings from seven patients with Parkinson's disease with externalised DBS leads. Recordings were made after overnight withdrawal of dopaminergic medication and on usual medication, during rest and simple and complex button-press tasks. Signals are released at 300 Hz and include bipolar STN LFPs, EMG, and MEG beamformer virtual electrodes for SMA and bilateral M1.",
-  "methods_description": "Patients with externalised DBS leads were recorded simultaneously with MEG and STN LFP in OFF and ON medication sessions during rest and simple/complex button-press tasks. MEG was reduced to beamformer virtual electrodes (SMA, left M1, right M1), and STN LFPs were bipolar. The authors' FieldTrip files at 300 Hz were converted to BrainVision float32 with unchanged values.",
+  "title": "Litvak-2011-resting-10.1093/brain/awq332",
+  "description": "A derivative BIDS repackaging of simultaneous subthalamic nucleus local field potential (LFP) and magnetoencephalography (MEG)-derived cortical recordings from seven Parkinson's disease patients with externalised DBS leads. Recordings were made after overnight withdrawal of dopaminergic medication and on usual medication, during rest and simple and complex button-press tasks. Signals are released at 300 Hz as bipolar STN LFPs, EMG, and MEG beamformer virtual electrodes for SMA and bilateral M1.",
+  "methods_description": "Patients with externalised DBS leads were recorded with simultaneous MEG and STN LFP in OFF and ON medication sessions during rest and button-press tasks. MEG was reduced to beamformer virtual electrodes (SMA, left M1, right M1) and the data were released at 300 Hz in FieldTrip format. They were then converted to BrainVision float32 for this release.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -46,14 +46,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
       "term": "Levodopa",
@@ -81,7 +81,7 @@
     {
       "identifier": "10.1523/JNEUROSCI.0767-12.2012",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.clinph.2016.01.015",
@@ -116,6 +116,9 @@
   ],
   "funding_references": [
     {
+      "funder_name": "Marie Curie Intra European fellowship MEIF-CT-2006 038858"
+    },
+    {
       "funder_name": "Parkinson’s UK, training fellowship"
     },
     {
@@ -131,15 +134,16 @@
       "funder_name": "Wellcome Trust"
     },
     {
-      "funder_name": "Marie Curie",
-      "award_number": "MEIF-CT-2006 038858",
-      "award_title": "Marie Curie Intra European fellowship"
+      "funder_name": "Marie Curie Intra European fellowship",
+      "award_number": "MEIF-CT-2006-038858"
     },
     {
-      "funder_name": "Parkinson's UK"
+      "funder_name": "Parkinson's UK",
+      "award_title": "training fellowship"
     },
     {
-      "funder_name": "British Technion Society"
+      "funder_name": "British Technion Society",
+      "award_title": "Coleman-Cohen fellowship"
     },
     {
       "funder_name": "UK Parkinson's Appeal"
@@ -173,5 +177,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "249e72b80a17e80a68e4929bfc457bb0855066456f20c37d5478cb22fd38b39c"
+  "source_hash": "9cf3375afbb6b8dc8161c7d8b9845aae6789b077efdc334115a9abff474a30f4"
 }
