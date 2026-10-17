@@ -51,3 +51,7 @@ revealed by simultaneous magnetoencephalography and intracranial recordings", J 
 > patients gave written informed consent prior to the study onset."
 
 Scope: the Figshare release holds 7 patients of that cohort ("due to ethical restrictions on data sharing", record).
+
+## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
+
+Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Measured on 17 Oct 2026 (1 Hz high-pass, 60 s, 8 subjects): DBS robust SD 0.7-1.8 units, EMG ~1.5, MEG-derived MISC ~10^2.
