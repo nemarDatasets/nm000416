@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Simultaneous STN LFP and MEG-derived cortical activity in Parkinson's disease, ON/OFF medication (Litvak-2011-resting-10.1093/brain/awq332)",
+  "title": "Simultaneous STN LFP and MEG-derived cortical activity in Parkinson's disease, ON/OFF medication",
   "description": "This derivative dataset contains simultaneous subthalamic nucleus (STN) local field potential recordings and MEG-derived cortical activity from seven patients with Parkinson's disease who had externalised DBS leads. Recordings were made after overnight withdrawal of dopaminergic medication and on usual medication, during rest and simple and complex button-press tasks. Signals are provided at 300 Hz as bipolar STN LFPs, EMG, and beamformer virtual electrodes for SMA and bilateral M1, repackaged from a Figshare release into BrainVision format.",
   "methods_description": "Patients with externalised DBS leads were recorded with simultaneous MEG and STN LFP after overnight medication withdrawal (OFF) and on medication (ON), performing rest and simple or complex button-press tasks. MEG was reduced to beamformer virtual electrodes (SMA, left M1, right M1) and STN LFPs were bipolar. Data were released at 300 Hz in FieldTrip format and converted to BrainVision float32 without changing values.",
   "license": "CC-BY-4.0",

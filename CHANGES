@@ -1,3 +1,7 @@
+1.0.1 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Simultaneous STN LFP and MEG-derived cortical activity in Parkinson's disease, ON/OFF medication'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.0 2026-10-08
   - Repackaging of Figshare doi:10.6084/m9.figshare.31254136 (derivative) for NEMAR.
   - (Oct 2026, external review by J. Gadonneix, issue #1) README 'Units of the STN LFP and EMG': units stay n/a (no unit in the FieldTrip files or the record); Litvak et al. 2012's 20 µV LFP threshold and the 0.7-1.8 robust SD documented as evidence for µV, to be confirmed by the authors. Data and sidecars unchanged (code/jfb1030_fix_nm000416.py).
