@@ -11,6 +11,11 @@ represented only by beamformer virtual electrodes for SMA, left M1 and right M1 
 SMA [-2 -10 59], left M1 [-37 -25 62], right M1 [37 -25 62], affine-transformed to each patient's anatomy). The raw
 MEG and raw LFP are not part of the release.
 
+
+## Citation and contact
+
+Vladimir Litvak, Ashwani Jha, Ashwini Oswal, Patricia Limousin, Tom Foltynie, Ludvic Zrinzo, Marwan Hariz, Peter Brown. "Simultaneous STN LFP and MEG-derived cortical activity in Parkinson's disease, ON/OFF medication (Litvak et al.) - DERIVATIVE". https://figshare.com/articles/dataset/31254136. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 - Figshare: Vladimir Litvak, Ashwani Jha, Ashwini Oswal, Patricia Limousin, Tom Foltynie, Ludvic Zrinzo, Marwan Hariz, Peter Brown. "Sumultaneous subthalamic local field potentials and MEG-derived cortical activity in Parkinson's patients ON and OFF dopaminergic medication". doi:10.6084/m9.figshare.31254136 (CC BY 4.0).
 - Acquisition and preprocessing: Litvak et al., Brain 2011 (doi:10.1093/brain/awq332) and J Neurosci 2012
@@ -64,3 +69,12 @@ record does not state units. Evidence that the LFP values are probably microvolt
 channels here have a robust SD of 0.7-1.8 units (see above), a typical µV range for bipolar STN LFP. Whether the released,
 preprocessed values (300 Hz) keep that scale, and the unit of the EMG channels, would need confirmation by the authors. If
 you assume µV, multiply MNE's values (read as volts) by 1e-6.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Approved by the joint ethics committee of the National Hospital for Neurology and Neurosurgery and the UCL Institute of Neurology (London, UK); patients gave written informed consent prior to the study onset. Source: Litvak et al. 2012, J Neurosci, doi:10.1523/JNEUROSCI.0767-12.2012 (Materials and Methods), one of the two acquisition references named by the Figshare record; this release is a subset of that cohort..
+
+## At a glance
+
+- 7 participant(s); task(s): complexleft, complexright, rest, simpleleft, simpleright (conversion is signal-identical; details in Conversion below).
