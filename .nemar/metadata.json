@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sumultaneous subthalamic local field potentials and MEG-derived cortical activity in Parkinson's patients ON and OFF dopaminergic medication",
-  "description": "Simultaneous magnetoencephalography (MEG)-derived cortical activity and subthalamic nucleus (STN) local field potential recordings from seven patients with Parkinson's disease with externalised DBS leads. Recordings were made after overnight withdrawal of dopaminergic medication and on medication, during rest and simple or complex button-press tasks. This is a signal-identical BIDS derivative of a Figshare release, with 300 Hz bipolar STN LFPs, EMG, and beamformer virtual electrodes for SMA and bilateral M1.",
-  "methods_description": "Patients with externalised DBS leads were recorded with simultaneous MEG and STN LFP after overnight medication withdrawal (ses-medoff) and on usual medication (ses-medon). Tasks were rest, simple and complex left/right button presses. MEG was reduced to beamformer virtual electrodes (SMA, left M1, right M1). Signals were released at 300 Hz as bipolar STN LFPs with bilateral first-dorsal-interosseous EMG, then repackaged to BIDS/BrainVision float32 with unchanged values.",
+  "description": "Simultaneous magnetoencephalography (MEG) and subthalamic nucleus local field potential (LFP) recordings from seven patients with Parkinson's disease who had externalised DBS leads. Recordings were made after overnight withdrawal of dopaminergic medication and on usual medication, during rest and simple or complex button-press tasks. This BIDS derivative provides 300 Hz bipolar STN LFPs, EMG, and MEG beamformer virtual electrodes for SMA and bilateral M1.",
+  "methods_description": "Patients with externalised DBS leads were recorded with simultaneous MEG and STN LFP in OFF and ON medication sessions during rest, simple button presses (digits 2-4 together) and complex sequential presses. The authors preprocessed the data to 300 Hz. They reduced MEG to beamformer virtual electrodes (SMA, left M1, right M1) and derived bipolar STN LFPs. Bilateral first dorsal interosseous EMG was also recorded. The data were repackaged from FieldTrip format into BrainVision float32 without changing values.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,19 +36,18 @@
   },
   "keywords": [
     {
+      "term": "MEG"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "subthalamic nucleus"
+    },
+    {
       "term": "Parkinson Disease",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -61,10 +60,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
     },
     {
-      "term": "local field potential"
-    },
-    {
-      "term": "MEG"
+      "term": "motor control"
     }
   ],
   "related_identifiers": [
@@ -76,12 +72,12 @@
     {
       "identifier": "10.1093/brain/awq332",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1523/JNEUROSCI.0767-12.2012",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1016/j.clinph.2016.01.015",
@@ -131,17 +127,14 @@
       "funder_name": "Wellcome Trust"
     },
     {
-      "funder_name": "Marie Curie",
-      "award_number": "MEIF-CT-2006 038858",
-      "award_title": "Intra European fellowship"
+      "funder_name": "Marie Curie Intra European fellowship",
+      "award_number": "MEIF-CT-2006 038858"
     },
     {
-      "funder_name": "Parkinson's UK",
-      "award_title": "Training fellowship"
+      "funder_name": "Parkinson's UK"
     },
     {
-      "funder_name": "British Technion Society",
-      "award_title": "Coleman-Cohen fellowship"
+      "funder_name": "British Technion Society"
     },
     {
       "funder_name": "UK Parkinson's Appeal"
@@ -172,8 +165,7 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "679c68dcea226837d064dd1f6bcd9c4c26bb6072bb6c09376f3b08b0ae7b8b20"
+  "source_hash": "35fe7de496a680e3455ce9d8f0afed04e42fb3f38af3fbba04dc377465275a51"
 }
