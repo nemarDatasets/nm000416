@@ -1,4 +1,4 @@
-# Simultaneous STN LFP and MEG-derived cortical activity in Parkinson's disease, ON/OFF medication (Litvak et al.) - DERIVATIVE
+# Sumultaneous subthalamic local field potentials and MEG-derived cortical activity in Parkinson's patients ON and OFF dopaminergic medication
 
 Simultaneous magnetoencephalography and subthalamic nucleus (STN) local field potential recordings from patients with
 Parkinson's disease with externalised DBS leads, recorded after overnight withdrawal of dopaminergic medication
@@ -14,14 +14,13 @@ MEG and raw LFP are not part of the release.
 
 ## Citation and contact
 
-Vladimir Litvak, Ashwani Jha, Ashwini Oswal, Patricia Limousin, Tom Foltynie, Ludvic Zrinzo, Marwan Hariz, Peter Brown. "Simultaneous STN LFP and MEG-derived cortical activity in Parkinson's disease, ON/OFF medication (Litvak et al.) - DERIVATIVE". https://figshare.com/articles/dataset/31254136. This deposit is a signal-identical BIDS conversion of that release.
+Vladimir Litvak, Ashwani Jha, Ashwini Oswal, Patricia Limousin, Tom Foltynie, Ludvic Zrinzo, Marwan Hariz, Peter Brown. "Sumultaneous subthalamic local field potentials and MEG-derived cortical activity in Parkinson's patients ON and OFF dopaminergic medication". https://doi.org/10.6084/m9.figshare.31254136.v1 (also at https://figshare.com/articles/dataset/31254136/1). This deposit is a signal-identical BIDS derivative conversion of that release.
 
 ## Source
-- Figshare: Vladimir Litvak, Ashwani Jha, Ashwini Oswal, Patricia Limousin, Tom Foltynie, Ludvic Zrinzo, Marwan Hariz, Peter Brown. "Sumultaneous subthalamic local field potentials and MEG-derived cortical activity in Parkinson's patients ON and OFF dopaminergic medication". doi:10.6084/m9.figshare.31254136 (CC BY 4.0).
+- Figshare: Vladimir Litvak, Ashwani Jha, Ashwini Oswal, Patricia Limousin, Tom Foltynie, Ludvic Zrinzo, Marwan Hariz, Peter Brown. "Sumultaneous subthalamic local field potentials and MEG-derived cortical activity in Parkinson's patients ON and OFF dopaminergic medication". doi:10.6084/m9.figshare.31254136.v1 (Figshare v1, spelling as registered; CC BY 4.0).
 - Acquisition and preprocessing: Litvak et al., Brain 2011 (doi:10.1093/brain/awq332) and J Neurosci 2012
   (doi:10.1523/JNEUROSCI.0767-12.2012). Further references in dataset_description.json.
-- All 8 Figshare files were downloaded and matched the Figshare MD5 checksums. The originals (7 zips and
-  subject_details.csv) are in `sourcedata/figshare-31254136/`, unchanged.
+- All 8 Figshare v1 files matched the Figshare MD5 checksums during download. The 7 original patient `.zip` archives remain at `doi:10.6084/m9.figshare.31254136.v1` and are omitted from `sourcedata/figshare-31254136/` on public release; `subject_details.csv` is retained in `sourcedata/figshare-31254136/`.
 
 ## Contents
 - 7 patients (`sub-<NN>` = patient number of the release), 131 recordings, 7.43 h at 300 Hz.
@@ -70,11 +69,15 @@ channels here have a robust SD of 0.7-1.8 units (see above), a typical µV range
 preprocessed values (300 Hz) keep that scale, and the unit of the EMG channels, would need confirmation by the authors. If
 you assume µV, multiply MNE's values (read as volts) by 1e-6.
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status (2026-12-04)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the CC-BY-4.0 licence stated by Figshare 31254136 v1).
 - Ethics approvals recorded in dataset_description.json: Approved by the joint ethics committee of the National Hospital for Neurology and Neurosurgery and the UCL Institute of Neurology (London, UK); patients gave written informed consent prior to the study onset. Source: Litvak et al. 2012, J Neurosci, doi:10.1523/JNEUROSCI.0767-12.2012 (Materials and Methods), one of the two acquisition references named by the Figshare record; this release is a subset of that cohort..
 
 ## At a glance
 
 - 7 participant(s); task(s): complexleft, complexright, rest, simpleleft, simpleright (conversion is signal-identical; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `derivative`) using `b3w11_convert_litvak.py` from the authors' 300 Hz FieldTrip raw structures into BrainVision float32 without modifying signal values (bipolar STN LFPs, bilateral EMG, SMA/M1 beamformer virtual electrodes, and trigger channel).

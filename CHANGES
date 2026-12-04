@@ -1,3 +1,9 @@
+1.0.3 2026-12-04
+  - Aligned dataset_description.json Name, README H1, and .nemar/metadata.json title with the exact Figshare v1 title (doi:10.6084/m9.figshare.31254136.v1).
+  - Pinned versioned DOI 10.6084/m9.figshare.31254136.v1 in SourceDatasets, ReferencesAndLinks, HowToAcknowledge, and .nemar/metadata.json; removed trailing period on Brain 2011 DOI.
+  - Documented omission of the 7 source patient ZIP archives from sourcedata/, repaired false no-licence boilerplate, and added ## Conversion.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-02
   - Enrichment: Name "Simultaneous STN LFP and MEG-derived cortical activity in Parkinson's disease, ON/OFF medication" -> author title.
   - Enrichment: SourceDatasets DOI bare.
