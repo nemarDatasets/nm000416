@@ -60,5 +60,6 @@
       "Description": "Repackaging only: each FieldTrip file -> BrainVision float32 with unchanged values; code in code/."
     }
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.3",
+  "DatasetDOI": "10.82901/nemar.nm000416"
 }
